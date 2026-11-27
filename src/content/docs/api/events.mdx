@@ -7,7 +7,8 @@ order: 5
 
 ## Events
 
-Every event carries `job` and `path`. As a bare object the tag is `event`;
+Every event carries `job`, and every one but the `models.*` events (which
+name the model by `id`) carries `path`. As a bare object the tag is `event`;
 in the JSON-RPC envelope the tag becomes the notification's `method` and
 the rest its `params`.
 
@@ -32,6 +33,58 @@ A stabilized clip's media is being measured ahead of an export.
 ### `export.failed`
 
 <Api of="event:export.failed" />
+
+### `captions.progress`
+
+<Api of="event:captions.progress" />
+
+### `captions.done`
+
+What was heard, ready for `captions.place`.
+
+<Api of="event:captions.done" />
+
+### `captions.failed`
+
+<Api of="event:captions.failed" />
+
+### `models.progress`
+
+<Api of="event:models.progress" />
+
+### `models.done`
+
+<Api of="event:models.done" />
+
+### `models.failed`
+
+<Api of="event:models.failed" />
+
+### `speech.progress`
+
+<Api of="event:speech.progress" />
+
+### `speech.done`
+
+<Api of="event:speech.done" />
+
+### `speech.failed`
+
+<Api of="event:speech.failed" />
+
+### `reverse.progress`
+
+<Api of="event:reverse.progress" />
+
+### `reverse.done`
+
+Pass its fields to `clips.useReversed` to show the reversed copy.
+
+<Api of="event:reverse.done" />
+
+### `reverse.failed`
+
+<Api of="event:reverse.failed" />
 
 ---
 

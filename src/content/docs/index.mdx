@@ -1,6 +1,6 @@
 ---
 title: 'Developer docs'
-description: 'Anything the Concat window can do to a project, your program can do through the Concat API, over JSON-RPC, MCP or gRPC.'
+description: 'Anything the Concat window can do to a project, your program can do through the Concat API, over JSON-RPC or MCP.'
 section: 'Start'
 order: 0
 ---
@@ -15,7 +15,6 @@ order: 0
 | Make an edit (add a clip, trim, title, effect)          | [Edit commands](/docs/api/edits)      |
 | Know what a clip / project / package looks like as JSON | [Types](/docs/api/types)              |
 | Script Concat over stdin or a socket                    | [JSON-RPC](/docs/transports/json-rpc) |
-| Use generated clients over HTTP/2                       | [gRPC](/docs/transports/grpc)         |
 | Connect an AI agent (Model Context Protocol)            | [MCP](/docs/transports/mcp)           |
 | Copy-paste a whole script                               | [Recipes](/docs/recipes)              |
 
@@ -24,8 +23,7 @@ order: 0
 > [!IMPORTANT]
 > What ships: every desktop release serves **JSON-RPC** from the window's **Settings ›
 > Automation** page while the editor is open, and is an **MCP** server for AI agents when started
-> as `concat --mcp`. `concat-cli` and **gRPC** come only with a build from source; no release
-> ships them.
+> as `concat --mcp`. `concat-cli` comes only with a build from source; no release ships it.
 
 **1. Run one call.** From a source checkout:
 
@@ -40,9 +38,9 @@ cargo run -p concat-cli -- api '{"method":"version"}'
   "id": null,
   "result": {
     "apiVersion": "0.2",
-    "concat": "0.2.12",
+    "concat": "0.2.13",
     "dirs": { "config": "…", "data": "…" },
-    "capabilities": ["events"]
+    "capabilities": ["events", "captions", "models", "speech"]
   }
 }
 ```
@@ -73,17 +71,16 @@ reports as events until it is done:
 > same API while the editor is open, in every desktop release. See
 > [JSON-RPC](/docs/transports/json-rpc).
 
-## The three ways in
+## The two ways in
 
 | Transport              | How you reach it                                                                                                | Status                                                                       |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | **JSON-RPC 2.0 lines** | The window's Automation page; from source, `concat-cli api` (stdin) and `concat-cli serve` (TCP or Unix socket) | In every desktop release, from the window. The CLI needs a build from source |
 | **MCP** over stdio     | `concat --mcp`: the app as an MCP server, its tools generated from the API's types                              | In every desktop release, since 0.2.8. See [MCP](/docs/transports/mcp)       |
-| **gRPC** over HTTP/2   | `concat-cli serve --grpc`, in a build with the `grpc` feature                                                   | Build from source only                                                       |
 
-JSON-RPC and gRPC carry the **same methods, payloads and errors**. A method
-added to the API reaches every transport without a change to any of them. The
-MCP server's tools are the same methods and edit commands, with schemas
+JSON-RPC carries the API's **methods, payloads and errors** as they are. A
+method added to the API reaches both transports without a change to either.
+The MCP server's tools are the same methods and edit commands, with schemas
 generated from the API's types.
 
 ## Five things to know
@@ -106,9 +103,8 @@ generated from the API's types.
 | The contract: methods, payloads, events, errors                                            | `src/crates/concat-api/src/message.rs`          |
 | The dispatcher that runs them                                                              | `src/crates/concat-api/src/lib.rs`              |
 | The JSON-RPC envelope                                                                      | `src/crates/concat-api/src/rpc.rs`              |
-| The socket server: JSON-RPC lines, gRPC, tokens                                            | `src/crates/concat-server/`                     |
+| The socket server: JSON-RPC lines, tokens                                                  | `src/crates/concat-server/`                     |
 | The MCP server behind `concat --mcp`                                                       | `src/crates/concat-mcp/`                        |
-| The gRPC service definition                                                                | `src/crates/concat-server/proto/concat.proto`   |
 | The CLI: `api` and `serve`, plus the engine tools `probe`, `render`, `preview` and `check` | `src/crates/concat-cli/src/main.rs`             |
 | The edit commands                                                                          | `src/crates/concat-project/src/commands/mod.rs` |
 

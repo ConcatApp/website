@@ -11,9 +11,20 @@ jsDelivr by `npm run assets:prepare` (a local clone at `../timeline` or `CONCAT_
 - Features the README claims, and nothing else: auto-captions (local Whisper), text-to-speech and voice cloning,
   background removal, keyframes with a curve editor, 100 effects, filters and transitions (not "170+ ... and
   text animations", which the README dropped on 2026-10-15), multi-track and multi-timeline editing, titles,
-  one-switch voice cleanup, export in H.264, HEVC and AV1 up to 4K 60 10-bit, 26 languages, and a
+  one-switch voice cleanup, export in H.264, HEVC and AV1 up to 4K 60 10-bit, 27 languages, and a
   built-in MCP server for AI agents.
-- The current release is 0.2.12 (tag v0.2.12, commit 995b2054, published 2026-11-19): Beats (a song's
+- The current release is 0.2.13 (tag v0.2.13, commit 0fab8e2f, published 2026-11-27): 22 new looks
+  (a Flash shelf, six transitions, eleven effects), every desktop export and caption run apart from
+  the editor so a crash under them no longer closes it, an export that stops taken up where it
+  stopped, a new Android app built for a phone, captions on a caption lane with one look, Text and
+  Captions as Library tabs, Text to speech as a dock pane, a new launch screen (a sidebar beside your
+  projects), Hungarian (27 languages), the studio voice about seven times faster. No iOS or iPadOS
+  build from 0.2.13 on; 0.2.12 remains the last one, and the site offers none. gRPC is gone from
+  the app: a build from source no longer offers it, and its docs page was removed. Its curated notes
+  are `notes/release-notes-0.2.13.md` in the app repo; the manifest, the API schema and the version
+  lines were synced from the release on 2026-11-27. Describe what a tag ships, checked with
+  `git show v0.2.13:<path>` in the app repo, never what is only on its main branch.
+- 0.2.12 (tag v0.2.12, commit 995b2054, published 2026-11-19): Beats (a song's
   beats and bars marked on its clips, snapping, Cut on beats), keyed width and height, sound treatments
   as switches on the clip, phone exports that finish, exports on Windows' software renderer, graphics
   memory placed where there is room, and nothing lost on the way out (settings, voiceover takes, parts
@@ -43,15 +54,19 @@ jsDelivr by `npm run assets:prepare` (a local clone at `../timeline` or `CONCAT_
   `concat --mcp` (through the window's server when Automation is on, headless otherwise; the app repo's
   `docs/MCP.md`). From 0.2.10 `concat --schema` prints the whole API as JSON Schema; the site's copy was
   synced from an installed 0.2.10 on 2026-11-11 (`CONCAT_BIN=/Applications/Concat.app/Contents/MacOS/concat
-  npm run api:sync` works on a Mac with the release installed). Live mode, an agent on the project open in the window, is still planned (#337). gRPC and
-  `concat-cli` need a build from source; no release ships them. No release check launches `concat --mcp`
+  npm run api:sync` works on a Mac with the release installed). Live mode, an agent on the project open in the window, is still planned (#337).
+  `concat-cli` needs a build from source; no release ships it. gRPC was removed in 0.2.13. In
+  0.2.13 `version` answers `capabilities` `events`, `captions`, `models`, `speech`, then the
+  transport's name (`json-rpc`, `unix-socket` or `mcp`) and `gpu` where frames composite on one
+  (checked on the packaged macOS arm64 build's `concat --mcp headless`, 2026-11-27). No release check launches `concat --mcp`
   from a packaged build yet; CI tests the server built from source.
 - Platforms shown on the site are whatever the release manifest ships. 0.2.10 (the same set as 0.2.8): Windows (x64 only; ARM64 is
   paused, #326; not code-signed, so SmartScreen asks and Smart App Control refuses), macOS (Apple Silicon,
   Intel, unsigned; macOS 12, and on Intel the ONNX Runtime features need 13.4), Linux (AppImage/deb/rpm/Arch,
   x86_64 and aarch64), Android (arm64 APK, Android 8.0+; no CI run has launched the arm64 APK, and the
   OpenGL ES path for phones without Vulkan has only run on an emulator), iOS (arm64 IPA, beta, sideload,
-  iOS 15+). The picker builds its list from the manifest, so a paused architecture drops out by itself; the
+  iOS 15+; none from 0.2.13 on, so `src/lib/releases.ts` has no iOS entry and the pages say 0.2.12
+  remains the last iOS and iPadOS build). The picker builds its list from the manifest, so a paused architecture drops out by itself; the
   Windows card's summary is worked out from the architectures shipped.
 - Distribution is GitHub Releases. Linux also has an Arch package in the manifest and a community Flatpak
   on Flatpark (linked as text in the picker note). 0.2.6 shipped to the Microsoft Store; 0.2.7 to 0.2.10 do

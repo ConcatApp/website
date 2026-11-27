@@ -1,0 +1,82 @@
+---
+title: What's new in Concat 0.2.13
+description: 22 new effects, transitions and flashes, exports and captions that keep the editor open whatever happens, a new Android app, and a studio voice seven times faster.
+date: 2026-11-27
+icon: update
+---
+
+Concat 0.2.13 is out. It brings 22 new looks, exports and captions that keep the editor open
+whatever happens under them, a new Android app and a much faster studio voice. Here is what you
+get when you update.
+
+## 22 new looks
+
+A new **Flash** shelf holds Flash, Strobe, Flicker, Beat Pulse and RGB Flash, made for cutting
+to music.
+
+- **Six transitions**: Flash, Luma Wipe, Doors, Blinds, Mosaic and Ripple.
+- **Eleven effects**: Glitch, VHS Tracking, Old Film, Lens Flare, Split Screen, Mirror,
+  Kaleidoscope, Blur Frame, Light Leak, Zoom Pulse and Duotone.
+
+## The editor stays open
+
+Every export on a computer now runs apart from the editor, and captions are made the same way.
+A crash in a graphics driver, a decoder or an encoder no longer takes the editor with it: your
+project stays on screen and Concat says what happened.
+
+An export that stops is taken up where it stopped, not from its first frame.
+
+## A new Android app
+
+Concat on Android is built for a phone from the ground up: a home of project cards, a timeline
+you move, trim, snap and fling with your thumb, and editing right on the preview. Captions, text
+to speech, voiceover, effects, filters, transitions, stickers, freeze, reverse, replace, crop,
+masks and animation are all there, and read aloud can use the phone's own voice. It installs over
+the old app as an update.
+
+## Captions with one look
+
+Captions live on a caption lane of their own with one look. Restyle one caption and the whole
+lane follows, as one undo step. **Text** and **Captions** are now tabs of their own in the
+Library.
+
+## Faster
+
+We measured each row before and after on one machine:
+
+| What Concat does                                                 | Before | After  | Faster   |
+| ---------------------------------------------------------------- | ------ | ------ | -------- |
+| Read 88 words aloud in the studio voice, on an Apple silicon Mac | 74.5 s | 10.6 s | **7x**   |
+| Mix the sound of a 22-second export, on an Android 15 emulator   | 20.6 s | 7.3 s  | **2.8x** |
+| Export that 22-second 1080x1920 video, on the same emulator      | 55 s   | 33 s   | **1.7x** |
+
+An export's sound is now mixed while its picture is drawn, not after it.
+
+Scrubbing shows the frame under the playhead at once, and a caption is painted once and held,
+whatever the preview's quality.
+
+## Smaller things that got better
+
+- **Text to speech** is a pane of the dock, beside Keyframes.
+- A new launch screen: a sidebar beside your projects.
+- A speed curve keeps the points you drew, through an undo, a trim or a paste.
+- Concat speaks Hungarian.
+- In the media bin, Shift+click selects a range, Ctrl+click toggles one and Ctrl+A takes every
+  card.
+- On Windows the window resizes from its edges and corners, and a preview whose graphics adapter
+  fails is drawn by the processor instead.
+- Captions run on macOS 12 and on 13.0 to 13.2.
+- A clip at another speed with its pitch kept plays every sound where its picture is.
+- Imported effects and looks are drawn in an export as they are in the preview.
+- Cancel stops a long export's sound at once, and an export goes to the open project's folder
+  or the folder you last picked.
+- Play plays on a computer with no sound device.
+- A press that wobbles a few pixels selects the clip, and Ctrl+C, Ctrl+V and Ctrl+A edit the
+  text of the field you are typing in.
+- On Android the screen stays on while an export, a transcription or a download runs.
+
+## Get it
+
+[Download Concat 0.2.13](https://github.com/jub0t/Concat/releases/tag/v0.2.13) for Windows,
+macOS, Linux and Android, or pick your system on the [download page](/#download). If you already
+have Concat on a computer, **Settings › Version** offers the update.

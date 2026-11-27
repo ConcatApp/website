@@ -30,8 +30,6 @@ Everything that crosses the API is one of three JSON objects.
 
 On stdin or a socket the three travel inside the JSON-RPC 2.0 envelope,
 which adds an `id` and nothing else. See [JSON-RPC](/docs/transports/json-rpc).
-gRPC carries the same JSON as text inside a protobuf message. See
-[gRPC](/docs/transports/grpc).
 
 ---
 
@@ -134,7 +132,7 @@ An error has a `code` you branch on and a `message` you can show a person.
 | `failed`       | -32000          | Everything else: a file that would not read or write, a decode that failed, a model that did not download                                            |
 
 In the JSON-RPC envelope the number is `error.code` and the name is
-`error.data.code`. Over gRPC both are fields of the `Error` message.
+`error.data.code`.
 
 ---
 
@@ -154,10 +152,13 @@ Capability names:
 | Name          | Means                                             |
 | ------------- | ------------------------------------------------- |
 | `events`      | Jobs report through events. Every build has it    |
+| `captions`    | `captions.transcribe` and `captions.place`        |
+| `models`      | `models.list`, `models.download`, `models.delete` |
+| `speech`      | `speech.speak`, reading text aloud                |
 | `gpu`         | Frames composite on a GPU. Depends on the machine |
 | `json-rpc`    | Listening for JSON-RPC lines on TCP               |
 | `unix-socket` | Listening for JSON-RPC lines on a Unix socket     |
-| `grpc`        | Listening for gRPC                                |
+| `mcp`         | Served through `concat --mcp`                     |
 
 ### The contract as JSON Schema
 

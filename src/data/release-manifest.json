@@ -1,115 +1,105 @@
 {
   "schema": 2,
   "product": "Concat",
-  "version": "0.2.12",
-  "tag": "v0.2.12",
+  "version": "0.2.13",
+  "tag": "v0.2.13",
   "models_release": "models-v1",
   "binaries": {
     "macos": {
       "arm64": {
         "dmg": {
-          "file": "Concat-0.2.12-macos-arm64.dmg",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-macos-arm64.dmg",
-          "bytes": 84836722,
-          "sha256": "91cfb542d8df619e8359d11a038fa3a0592231b8968f470e8aa2f7aafa3d13db"
+          "file": "Concat-0.2.13-macos-arm64.dmg",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-macos-arm64.dmg",
+          "bytes": 87044482,
+          "sha256": "0d978c8aa408921a009b8e1cb3f96387596806d64428e3e623ae8342b5e2b6f8"
         }
       },
       "x86_64": {
         "dmg": {
-          "file": "Concat-0.2.12-macos-x86_64.dmg",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-macos-x86_64.dmg",
-          "bytes": 112700694,
-          "sha256": "b80281adb22dc85e0f47ac091a091924e4a0cec035699816d1ade7f432d30fd6"
+          "file": "Concat-0.2.13-macos-x86_64.dmg",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-macos-x86_64.dmg",
+          "bytes": 115703948,
+          "sha256": "9bb8e13e8d1e176d739f75e1776f145b816a5bf98df886473f113cdba9aeba62"
         }
       }
     },
     "linux": {
       "x86_64": {
         "deb": {
-          "file": "Concat-0.2.12-linux-x86_64.deb",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-linux-x86_64.deb",
-          "bytes": 156267896,
-          "sha256": "b3856dacc4d81e00f7e1d95d7a02dba095a9741deab6161c7297bb8a7fb39dfb"
+          "file": "Concat-0.2.13-linux-x86_64.deb",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-linux-x86_64.deb",
+          "bytes": 158541392,
+          "sha256": "bf5204f000cdfa2a389a1c28a3c70ad4a1482b439280f36e5621ac319578dc87"
         },
         "rpm": {
-          "file": "Concat-0.2.12-linux-x86_64.rpm",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-linux-x86_64.rpm",
-          "bytes": 155533189,
-          "sha256": "1c19f9d0c6ff17c6438652a3d2333d3dd3748503b10cacfd55326f3e8a0712a7"
+          "file": "Concat-0.2.13-linux-x86_64.rpm",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-linux-x86_64.rpm",
+          "bytes": 157806613,
+          "sha256": "ee0f6cd80a2f3150a51750b8d2e8d24436a58dd5cb4269711c115e552cd853d3"
         },
         "appimage": {
-          "file": "Concat-0.2.12-x86_64.AppImage",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-x86_64.AppImage",
-          "bytes": 142109176,
-          "sha256": "73270afafa2c809c9b03cfea89fb2f53af46c0c6e46e164ccce00ec76fff08d0"
+          "file": "Concat-0.2.13-x86_64.AppImage",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-x86_64.AppImage",
+          "bytes": 144120312,
+          "sha256": "30457e72486771a0498b440fdd2068ee8a6898c24c82edb3d787b38be46d39c9"
         },
         "pacman": {
-          "file": "Concat-0.2.12-linux-x86_64.pkg.tar.zst",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-linux-x86_64.pkg.tar.zst",
-          "bytes": 145787150,
-          "sha256": "8c43e4cd016ad90e3ab2c74ee2d027122347a63493fb80dfd76cf90c278d2939"
+          "file": "Concat-0.2.13-linux-x86_64.pkg.tar.zst",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-linux-x86_64.pkg.tar.zst",
+          "bytes": 147641479,
+          "sha256": "20b838c35ca860b225a3890fe71c17f42a37f1b71080f9fccf367a90af4ee99c"
         }
       },
       "aarch64": {
         "deb": {
-          "file": "Concat-0.2.12-linux-aarch64.deb",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-linux-aarch64.deb",
-          "bytes": 143918704,
-          "sha256": "1931236d5ae5e57cb8a085e6318b5269fd0901f48665da63aaf74eb6cfe5a064"
+          "file": "Concat-0.2.13-linux-aarch64.deb",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-linux-aarch64.deb",
+          "bytes": 146132364,
+          "sha256": "2bae3289d694a1e4dfab3d9f96b20d985d5a33b6b261ec0712dc55c8e8d8bee9"
         },
         "rpm": {
-          "file": "Concat-0.2.12-linux-aarch64.rpm",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-linux-aarch64.rpm",
-          "bytes": 142991329,
-          "sha256": "81b33c31207ffdbe5397ed4843b31d86c794be5e743e1a4d1c50b836c151e2cf"
+          "file": "Concat-0.2.13-linux-aarch64.rpm",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-linux-aarch64.rpm",
+          "bytes": 145178724,
+          "sha256": "a23b1d9e9cac721b5b8eb8e828a969402c2299ec620a6aa8cfee5ac69f797299"
         },
         "appimage": {
-          "file": "Concat-0.2.12-aarch64.AppImage",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-aarch64.AppImage",
-          "bytes": 128846344,
-          "sha256": "2636cef718d882733f57ea9d9f080de03d33b3df64e4305862123978f0ee4692"
+          "file": "Concat-0.2.13-aarch64.AppImage",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-aarch64.AppImage",
+          "bytes": 130783752,
+          "sha256": "1fc7dc0b95e546bac27cd5ac2ff5213f3f12d7ca0872289dcefe667a75ba6a2a"
         },
         "pacman": {
-          "file": "Concat-0.2.12-linux-aarch64.pkg.tar.zst",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-linux-aarch64.pkg.tar.zst",
-          "bytes": 135185807,
-          "sha256": "92142bcac920b0ed943241751daa73bd20951ef59064ccbe4d4ab1d50e7d208f"
+          "file": "Concat-0.2.13-linux-aarch64.pkg.tar.zst",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-linux-aarch64.pkg.tar.zst",
+          "bytes": 137202491,
+          "sha256": "06a6e81d09c986978b6088654e9968a564afa786e30333335db3397cf79b29bd"
         }
       }
     },
     "windows": {
       "x86_64": {
         "setup": {
-          "file": "Concat-0.2.12-windows-x86_64-setup.exe",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-windows-x86_64-setup.exe",
-          "bytes": 101698217,
-          "sha256": "02d15bed7961d6174d8c2c58b9748187051c332dbc749b8faee1ef39e8f9ad06"
+          "file": "Concat-0.2.13-windows-x86_64-setup.exe",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-windows-x86_64-setup.exe",
+          "bytes": 103116717,
+          "sha256": "36883d98cb0f96ccf188c92a1a08a23fc583c971a207567c07ae4c91f29349b0"
         },
         "msi": {
-          "file": "Concat-0.2.12-windows-x86_64.msi",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-windows-x86_64.msi",
-          "bytes": 118108160,
-          "sha256": "32c8ca9b942257464817bed8fefd288732b9189040bcdb42154c91f5e9deb746"
+          "file": "Concat-0.2.13-windows-x86_64.msi",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-windows-x86_64.msi",
+          "bytes": 119717888,
+          "sha256": "c4548f520d385e0c59f6881d3caff2d582f67da26dd4a9dad85ad89f110ffe4d"
         }
       }
     },
     "android": {
       "arm64": {
         "apk": {
-          "file": "Concat-0.2.12-android-arm64.apk",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-android-arm64.apk",
-          "bytes": 97342344,
-          "sha256": "e21cbc2d4ec0cf42081f93ab1c248a5c7a1b38d0dbc264682f861f69d3e5ae48"
-        }
-      }
-    },
-    "ios": {
-      "arm64": {
-        "ipa": {
-          "file": "Concat-0.2.12-ios-arm64.ipa",
-          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-ios-arm64.ipa",
-          "bytes": 95808584,
-          "sha256": "a741eeb850c33caf42a30d13fd6d67696d0407957103e2e3a2f83f55ca9e7753"
+          "file": "Concat-0.2.13-android-arm64.apk",
+          "url": "https://github.com/jub0t/Concat/releases/download/v0.2.13/Concat-0.2.13-android-arm64.apk",
+          "bytes": 46486574,
+          "sha256": "bf5019dcd9fe585f87b5a8519281df66db6c88a9ec8ece69d21f3ffcfe2a8cf4"
         }
       }
     }

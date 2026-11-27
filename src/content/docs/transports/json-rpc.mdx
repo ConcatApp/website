@@ -127,7 +127,6 @@ Concat API 0.2: writes under /Users/ada
 | --------------- | -------------------------------------------------------------------------------------------- |
 | `--json ADDR`   | TCP address for JSON-RPC lines. Default `127.0.0.1:7420` when nothing else is asked for      |
 | `--socket PATH` | A Unix socket path (Unix only). A file already there is replaced                             |
-| `--grpc ADDR`   | gRPC, in a build with the feature. See [gRPC](/docs/transports/grpc)                         |
 | `--token TOKEN` | The token every connection presents. Also `CONCAT_API_TOKEN`. Minted when absent; see below  |
 | `--root DIR`    | A folder the API may write under. Repeatable. Your home when absent; `--root /` for anywhere |
 
@@ -213,7 +212,6 @@ Every connection, **loopback included**, presents the token as its
   a stronger one instead.
 - After three wrong tokens from one address, that address waits before it
   is heard again: 250 ms, doubling to a minute. The right token clears it.
-  This holds for gRPC too.
 
 Why loopback too: another user's process on the same machine reaches
 `127.0.0.1` as easily as yours does.

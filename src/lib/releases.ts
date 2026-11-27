@@ -164,14 +164,7 @@ const SPEC: Array<Omit<PlatformModel, 'arches'> & { arches: ArchSpec[] }> = [
       { id: 'arm64', label: 'ARM64', hint: 'phones and tablets', formats: [['apk', 'APK']] },
     ],
   },
-  {
-    id: 'ios',
-    name: 'iOS',
-    summary: 'IPA, beta',
-    archPrompt: 'Device',
-    note: 'Beta. Install the IPA by sideloading on iPhone or iPad.',
-    arches: [{ id: 'arm64', label: 'iPhone and iPad', formats: [['ipa', 'IPA']] }],
-  },
+  // No iOS entry: there is no iPhone or iPad build from 0.2.13 on (0.2.12 was the last).
 ];
 
 /** Platforms, architectures and files that actually exist in the manifest, in display order. */

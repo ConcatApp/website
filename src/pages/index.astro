@@ -161,7 +161,7 @@ const sides = [
       {
         icon: Braces,
         term: 'API',
-        text: 'An MCP server built into the app for AI agents (concat --mcp), and JSON-RPC from the open window for scripts. A build from source adds gRPC.',
+        text: 'An MCP server built into the app for AI agents (concat --mcp), and JSON-RPC from the open window for scripts.',
       },
       {
         icon: Terminal,
@@ -214,8 +214,8 @@ const faq = [
     code: macos?.command,
   },
   {
-    q: 'How do I install it on iPhone or iPad?',
-    a: 'iOS is in beta and is not on the App Store. Download the IPA from the picker and install it by sideloading.',
+    q: 'Is there a version for iPhone or iPad?',
+    a: 'Not from 0.2.13 on. 0.2.12 remains the last build for iPhone and iPad.',
   },
   {
     q: 'What hardware do I need?',
@@ -248,7 +248,7 @@ const ld = [
       'The free, open-source video editor with auto-captions, text-to-speech, background removal, keyframes, effects and 4K export that runs entirely on your machine.',
     applicationCategory: 'MultimediaApplication',
     applicationSubCategory: 'Video editor',
-    operatingSystem: 'Windows, macOS, Linux, Android, iOS',
+    operatingSystem: 'Windows, macOS, Linux, Android',
     softwareVersion: manifest.version,
     license: 'https://www.gnu.org/licenses/agpl-3.0.html',
     isAccessibleForFree: true,
@@ -428,7 +428,7 @@ const ld = [
     <Section
       id="download"
       title="Runs everywhere."
-      lead={`Windows, macOS, Linux, Android and iOS. Every build is a GitHub Releases asset with a checksum. Current version ${manifest.version}.`}
+      lead={`Windows, macOS, Linux and Android. Every build is a GitHub Releases asset with a checksum. Current version ${manifest.version}.`}
     >
       <div class="band rounded-[28px] p-3 sm:rounded-[40px] sm:p-[30px]" data-reveal>
         <Downloader platforms={platforms} />
@@ -698,7 +698,7 @@ const ld = [
         worth watching.
       </h2>
       <p class="text-lead mx-auto mt-4 text-fg-muted">
-        Free and open source · Windows, macOS, Linux, Android and iOS
+        Free and open source, for Windows, macOS, Linux and Android
       </p>
       <div class="mt-7 flex justify-center">
         <DownloadButton platforms={platforms} all={false} />
